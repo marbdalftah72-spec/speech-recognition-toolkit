@@ -92,3 +92,14 @@ examples/demo.py   runnable end-to-end demo
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+
+---
+
+## 🖼️ Project Snapshot
+
+![Speech Recognition Toolkit cover](https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=160&section=header&text=Speech%20Recognition%20Toolkit&fontSize=38&fontColor=ffffff&animation=fadeIn)
+
+![Speech Recognition Toolkit repository card](https://github-readme-stats.vercel.app/api/pin/?username=marbdalftah72-spec&repo=speech-recognition-toolkit&theme=tokyonight&hide_border=true)
+
+[🌐 Portfolio](https://marbdalftah72-spec.github.io/portfolio/) · [💼 LinkedIn](https://www.linkedin.com/in/ammar-abdelfttah-4279b0325/) · [🐙 GitHub Profile](https://github.com/marbdalftah72-spec)
