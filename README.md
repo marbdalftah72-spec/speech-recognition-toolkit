@@ -16,7 +16,7 @@ augmentation, persistence (JSON + SQLite), validation, and reporting.
 ## Quick start
 
 ```bash
-cd project14-speech-recognition-toolkit
+cd speech-recognition-toolkit
 python3 -m unittest discover -s tests -v
 python3 -m speech_toolkit.cli --help
 python3 examples/demo.py
@@ -102,4 +102,4 @@ MIT — see [LICENSE](LICENSE).
 
 ![Speech Recognition Toolkit repository card](https://github-readme-stats.vercel.app/api/pin/?username=marbdalftah72-spec&repo=speech-recognition-toolkit&theme=tokyonight&hide_border=true)
 
-[🌐 Portfolio](https://marbdalftah72-spec.github.io/portfolio/) · [💼 LinkedIn](https://www.linkedin.com/in/ammar-abdelfttah-4279b0325/) · [🐙 GitHub Profile](https://github.com/marbdalftah72-spec)
+[🌐 Portfolio](https://marbdalftah72-spec.github.io/portfolio/) · [💼 LinkedIn](https://www.linkedin.com/in/ammar-abdelfattah-ai/) · [🐙 GitHub Profile](https://github.com/marbdalftah72-spec)
